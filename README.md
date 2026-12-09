@@ -1,8 +1,8 @@
 # Your Cat's One-Line Review of Your Life Choices
 
 [![make.fun](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/competitions/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
-[![Rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/panji913/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/rank.svg)](https://make.fun/competitions/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
-[![Reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/panji913/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/reward.svg)](https://make.fun/competitions/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![Rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/panji913/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70-v2/rank.svg)](https://make.fun/competitions/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![Reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/panji913/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70-v2/reward.svg)](https://make.fun/competitions/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 
 A one-line review of its owner's life choices, written from the cat's
 point of view, by a tiny deterministic Node program for make.fun
