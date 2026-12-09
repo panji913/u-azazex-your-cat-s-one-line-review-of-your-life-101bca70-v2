@@ -1,19 +1,19 @@
-// Your Cat's One-Line Review of Your Life Choices
-// make.fun entry by @panji913 — a tiny deterministic Node program.
+// Your Cat's One-Line Review of Your Life Choices.
+// make.fun entry by @panji913.
 //
-// It writes one fixed line — the cat's review — to /output/entry.txt
-// (or to the directory in MAKEFUN_OUTPUT_DIR when set). No input, no
-// clock, no network, no randomness: every run writes exactly the same
-// bytes, so the judges always read the same review. The line is 131
-// characters, inside the competition's 1–199 character gate.
+// One fixed sentence, written from the cat's point of view. The program
+// takes no input, never looks at the clock, makes no network calls and
+// rolls no dice, so every run prints and stores exactly the same bytes.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const review =
-  "He quit going out, bought a heated blanket, and now I rule his chest like a throne — 5 stars, the best bad decision he's ever made.";
+  "My human gave up sunlight, friends, and a sensible bedtime for a warm laptop and 3 a.m. snacks — I nap on his keyboard while he works, and I have never approved of his choices more.";
 
+const text = review + "\n";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+
 mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), review + "\n", "utf8");
-console.log(review);
+writeFileSync(join(outDir, "entry.txt"), text, "utf8");
+process.stdout.write(text);
