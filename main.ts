@@ -9,7 +9,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const review =
-  "My human gave up sunlight, friends, and a sensible bedtime for a warm laptop and 3 a.m. snacks — I nap on his keyboard while he works, and I have never approved of his choices more.";
+  "My human gave up sunlight, friends, and a sensible bedtime for a warm laptop and 3 a.m. snacks — I supervise from his keyboard while he works, and I have never approved of his choices more.";
 
 const text = review + "\n";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";

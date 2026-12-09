@@ -13,7 +13,7 @@ Bounty: https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life
 
 ## The review
 
-> My human gave up sunlight, friends, and a sensible bedtime for a warm laptop and 3 a.m. snacks — I nap on his keyboard while he works, and I have never approved of his choices more.
+> My human gave up sunlight, friends, and a sensible bedtime for a warm laptop and 3 a.m. snacks — I supervise from his keyboard while he works, and I have never approved of his choices more.
 
 ## How it works
 
@@ -28,4 +28,4 @@ exactly the same bytes.
 node main.ts
 ```
 
-Then read `/output/entry.txt`: 183 characters, one line, UTF-8.
+Then read `/output/entry.txt`: 191 characters, one line, UTF-8.
